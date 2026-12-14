@@ -1,4 +1,4 @@
-# Hi, I'm Tusko Trush [![wakatime](https://wakatime.com/badge/user/36bf7ce8-0e11-4e63-bea7-06612a86747f.svg)](https://wakatime.com/@36bf7ce8-0e11-4e63-bea7-06612a86747f) <img src="https://komarev.com/ghpvc/?username=tusko&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> [![SagBot score for frontend.im](https://sagbot.app/badge/frontend.im.svg?style=compact&d=1)](https://sagbot.app/d/frontend.im)
+# Hi, I'm Tusko Trush [![wakatime](https://wakatime.com/badge/user/36bf7ce8-0e11-4e63-bea7-06612a86747f.svg)](https://wakatime.com/@36bf7ce8-0e11-4e63-bea7-06612a86747f) <img src="https://komarev.com/ghpvc/?username=tusko&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 
 🔭 15+ years in web development. 🇺🇦 Based in Lviv, Ukraine.
 
